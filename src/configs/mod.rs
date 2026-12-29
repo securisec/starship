@@ -34,6 +34,8 @@ pub mod firebase;
 pub mod ghidra;
 pub mod mise;
 pub mod obsidian;
+pub mod codetrail;
+pub mod xfa;
 pub mod makefile;
 pub mod docker;
 pub mod asciinema;

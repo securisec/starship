@@ -37,6 +37,8 @@ pub const ALL_MODULES: &[&str] = &[
     "ghidra",
     "mise",
     "obsidian",
+    "codetrail",
+    "xfa",
     "makefile",
     "docker",
     "package",

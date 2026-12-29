@@ -26,6 +26,8 @@ mod firebase;
 mod ghidra;
 mod mise;
 mod obsidian;
+mod codetrail;
+mod xfa;
 mod makefile;
 mod docker;
 mod package;
@@ -80,6 +82,8 @@ pub fn handle<'a>(module: &str, context: &'a Context) -> Option<Module<'a>> {
         "ghidra" => ghidra::module(context),
         "mise" => mise::module(context),
         "obsidian" => obsidian::module(context),
+        "codetrail" => codetrail::module(context),
+        "xfa" => xfa::module(context),
         "makefile" => makefile::module(context),
         "docker" => docker::module(context),
         "package" => package::module(context),

@@ -39,6 +39,8 @@ impl<'a> RootModuleConfig<'a> for StarshipRootConfig<'a> {
                 "ghidra",
                 "mise",
                 "obsidian",
+                "codetrail",
+                "xfa",
                 "makefile",
                 "docker",
                 "php",
